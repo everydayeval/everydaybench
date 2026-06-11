@@ -1,0 +1,25 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and package builds
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Local secrets
+.env
+.env.*
+
+# Local run outputs
+runs/
+jobs*/
+
+# Local development-only smoke tasks
+dev/

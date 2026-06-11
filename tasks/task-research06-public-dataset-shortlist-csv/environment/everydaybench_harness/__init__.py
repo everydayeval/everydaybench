@@ -1,0 +1,2 @@
+"""Shared EverydayBench harness code."""
+
