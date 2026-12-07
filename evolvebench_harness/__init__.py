@@ -1,2 +1,0 @@
-"""Shared EvolveBench harness code."""
-

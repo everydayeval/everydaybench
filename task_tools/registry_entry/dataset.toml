@@ -1,0 +1,29 @@
+# EverydayBench on the Harbor registry.
+# The task list is generated: task_tools/harbor_dataset.py writes
+# the folder to publish and adds one [[tasks]] entry per task.
+
+[dataset]
+name = "everydayeval/everydaybench"
+version = "1.0.0"
+description = "77 human-authored everyday digital tasks across eight domains. Agents choose their own sources and outcomes; submissions are judged against fixed success criteria by direct tests, checks against the cited web pages, and rubric scoring."
+keywords = ["agents", "everyday-tasks", "live-web", "grounding", "rubric"]
+authors = [
+  { name = "Fangrui Huang" },
+  { name = "Bingyang Wang" },
+  { name = "Chuhan Li" },
+  { name = "Yijiang Li" },
+  { name = "Arpandeep Khatua" },
+  { name = "Austin Shen" },
+  { name = "Riki R Z Choi" },
+  { name = "Cuiyuanxiu Chen" },
+  { name = "Jin Huang" },
+  { name = "Zachary Robertson" },
+  { name = "Kate Lin" },
+  { name = "Akshay Paruchuri" },
+  { name = "Sheng Wang" },
+  { name = "Sijun Tan" },
+  { name = "Xin Liu" },
+  { name = "Zhengmin Ni" },
+  { name = "Sanmi Koyejo" },
+  { name = "Ehsan Adeli" },
+]

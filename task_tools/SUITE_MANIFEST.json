@@ -1,0 +1,427 @@
+{
+  "harness_file_count": 8,
+  "harness_sha256": "9874cea1e75eb5d5d04a69bfff7c4f73728ce2584ccbc4881b6b3584ba1468cd",
+  "judge_model_default": "openai/gpt-5.4",
+  "judge_provider_default": "OpenRouter",
+  "judge_ruleset": "record-rules-agentic-retry-advisory",
+  "judge_runs_default": 1,
+  "schema_version": "everydaybench-suite-manifest-v1",
+  "statistics": {
+    "outcome_components": {
+      "fewest_in_a_task": 2,
+      "mean_per_task": 4.3,
+      "most_in_a_task": 6,
+      "total": 329
+    },
+    "success_criteria": {
+      "fewest_in_a_task": 5,
+      "mean_per_task": 11.3,
+      "most_in_a_task": 22,
+      "total": 869
+    },
+    "success_criteria_by_route": {
+      "direct": 275,
+      "grounding": 302,
+      "scorer": 292
+    },
+    "tasks": 77,
+    "tasks_by_domain": {
+      "Business": 9,
+      "Consumer Products & Shopping": 12,
+      "Education & Careers": 9,
+      "Food, Culture & Entertainment": 9,
+      "Health & Public Affairs": 10,
+      "Research": 9,
+      "Software & Data Work": 9,
+      "Travel & Local Services": 10
+    }
+  },
+  "task_count": 77,
+  "tasks": [
+    {
+      "task": "task-biz01-list-crh-subsidiaries",
+      "task_file_count": 18,
+      "task_tree_sha256": "f78fedb34e4852f2f1e62a50fc502d77a8cbcfeeef0fe39f81a1e7cbb4b38573"
+    },
+    {
+      "task": "task-biz02-austin-bookstore-newsletter-launch-plan",
+      "task_file_count": 18,
+      "task_tree_sha256": "6bd4c06a6d6d3cfa8f29c30eac7e2548382137121e971e56bba5e75ed4cab5bb"
+    },
+    {
+      "task": "task-biz03-sneaker-reseller-stockx-or-goat-compare",
+      "task_file_count": 18,
+      "task_tree_sha256": "58e8215b88b2c9fa8b51557da79f2b5970e7ebe46ff3b499a82ee73ceb6cf0f8"
+    },
+    {
+      "task": "task-biz04-go-to-commercialcafe-and",
+      "task_file_count": 19,
+      "task_tree_sha256": "375e140877e91ae9cb4118fd03c280661363f45dd06f836f1c30fb30160bc8f7"
+    },
+    {
+      "task": "task-biz05-go-to-airbnb-and",
+      "task_file_count": 18,
+      "task_tree_sha256": "db307b65d913cfab9a79864e14eb9f8e28f0fb10fbee24d3f868262daca4e37c"
+    },
+    {
+      "task": "task-biz06-etf-portfolio-builder",
+      "task_file_count": 18,
+      "task_tree_sha256": "929c4c4990b4397e76ffca364eb70f624c41fa4a8867b6fef3f875e62810f979"
+    },
+    {
+      "task": "task-biz07-vc-portfolio-chain",
+      "task_file_count": 18,
+      "task_tree_sha256": "e34622010606f7c66d8b91a7e31335c11db2a43431e913b17cb20ab8e1f1202f"
+    },
+    {
+      "task": "task-biz08-grant-opportunity-tracker",
+      "task_file_count": 18,
+      "task_tree_sha256": "ea313b3b0ebe89f2b58f7ab8c49ae18f4c0b2dbfe8342034b38d9c3b3baec197"
+    },
+    {
+      "task": "task-biz09-local-business-competitor-map",
+      "task_file_count": 19,
+      "task_tree_sha256": "02e337a46430d2b97bcf3612efaaa3a6266f650abb7054a2b6de59b25442ae81"
+    },
+    {
+      "task": "task-edu01-search-organize-jobs-women-over-50",
+      "task_file_count": 19,
+      "task_tree_sha256": "dffceaebb4c507ca153ad82273978e1cff4b60d05de9825316da3954485c28bf"
+    },
+    {
+      "task": "task-edu02-grad-program-comparison",
+      "task_file_count": 18,
+      "task_tree_sha256": "ae9a7ec7bac9bc3b2f799f81a9d8174599e4a5c85b7674110bb52c70b010f6dc"
+    },
+    {
+      "task": "task-edu03-online-mba-compare",
+      "task_file_count": 18,
+      "task_tree_sha256": "20dca156cc7cf05db98f4719220311f6d667e1c7cfb5c6717d15108fb18ed8c7"
+    },
+    {
+      "task": "task-edu04-job-application-tracker",
+      "task_file_count": 18,
+      "task_tree_sha256": "1522599aec50e801a490f4aa6a99c40bbc8b3780868051c434dcc1a22f8dece9"
+    },
+    {
+      "task": "task-edu05-stanford-course-plan",
+      "task_file_count": 18,
+      "task_tree_sha256": "cd58b7a1e3428656ac34ac9556c38ebb1dfa13c240dc805e525da1e20b1694ce"
+    },
+    {
+      "task": "task-edu06-cs-phd-program-finder",
+      "task_file_count": 19,
+      "task_tree_sha256": "275e96a3d81d4fd54e30de82326298adedb841332da1f9da4f4dee23458a24e4"
+    },
+    {
+      "task": "task-edu07-job-gap-analyzer",
+      "task_file_count": 18,
+      "task_tree_sha256": "054201dab7fd1d7111a5509488626ec3894d348617e4afd9fa2fc7a29ce37526"
+    },
+    {
+      "task": "task-edu08-professor-research-chain",
+      "task_file_count": 21,
+      "task_tree_sha256": "c6c672d6104ec57521686015f623b6a99e2b6155ad060aa545ec66693eb2bd65"
+    },
+    {
+      "task": "task-edu09-scholarship-finder",
+      "task_file_count": 20,
+      "task_tree_sha256": "ffffa854cd0311a7d1dc2865fa23d86242c07d263a85a560891644e44874d9fe"
+    },
+    {
+      "task": "task-health01-what-are-the-drivingtraffic-exams",
+      "task_file_count": 18,
+      "task_tree_sha256": "02a6f3f8702ab2740e9c32d314e0683ed47ee445975e3afd65992654226e88a4"
+    },
+    {
+      "task": "task-health02-classify-hair-care-products-by-tier",
+      "task_file_count": 18,
+      "task_tree_sha256": "aabe5e8fa7c574629d349c6573eca9a66189f6e8e114490427765fbe427f28b8"
+    },
+    {
+      "task": "task-health03-go-to-bellarmine-sodexo-dining-hall",
+      "task_file_count": 18,
+      "task_tree_sha256": "782c05dc662ce22be1ffdafc4955ed7783d93c6d0fb5265a67051c4593245f99"
+    },
+    {
+      "task": "task-health04-go-to-the-usitc",
+      "task_file_count": 18,
+      "task_tree_sha256": "1ad3c1ead7093252a099fcd67f12b30b1f8c80eb6730e4ebdb9dfd89dfb31732"
+    },
+    {
+      "task": "task-health05-go-to-the-uscis",
+      "task_file_count": 18,
+      "task_tree_sha256": "dc9160bb32d5bd76f5c0b2147e9ceb651952ab25d9e16a884f5af70b0b400b24"
+    },
+    {
+      "task": "task-health06-go-to-the-bureau",
+      "task_file_count": 18,
+      "task_tree_sha256": "266aa6903096b003d0cdedf2f8fd3eda16ccf40a3cd7b44c1341a0b14f510f44"
+    },
+    {
+      "task": "task-health07-go-to-clinicaltrialsgov-and",
+      "task_file_count": 19,
+      "task_tree_sha256": "4c0de228515a407c35a1cbe2e2cbac219fe303cd40c680be5e29218a3b3d5dde"
+    },
+    {
+      "task": "task-health08-go-to-the-fdas",
+      "task_file_count": 19,
+      "task_tree_sha256": "3d77b51600194258dd99d274e03b4033bda7abe80e96de50cd3f0f5de2c61821"
+    },
+    {
+      "task": "task-health09-product-recall-alert-sheet",
+      "task_file_count": 18,
+      "task_tree_sha256": "0cd48e52d3da6d372cfe01c446473aaf4f90e8b3c9cffe927b406921678f3cb4"
+    },
+    {
+      "task": "task-health10-medication-cost-comparison",
+      "task_file_count": 18,
+      "task_tree_sha256": "12df78429545ca16e4600546dcd6a3a9865a0d614fa232d6b9fc1f46673b538e"
+    },
+    {
+      "task": "task-leisure01-compare-booker-shortlisted-novels",
+      "task_file_count": 18,
+      "task_tree_sha256": "eba2cac01aa8072d33d1e650a9f4497762f6a128bb11110c34eae4cc21e2c0d9"
+    },
+    {
+      "task": "task-leisure02-honkai-star-rail-progression-guide",
+      "task_file_count": 18,
+      "task_tree_sha256": "530271fae8677145f3f2a6b66cfb678ac18a9cf48e39fa7cb5491f7a28c60738"
+    },
+    {
+      "task": "task-leisure03-tell-me-best-hunter-class-solo-leveling",
+      "task_file_count": 18,
+      "task_tree_sha256": "80fa603fe5cd512ca255c38b75059e0acfae42c53e1098f1158626470936dcca"
+    },
+    {
+      "task": "task-leisure04-search-for-the-douban-rating",
+      "task_file_count": 18,
+      "task_tree_sha256": "0aa4560bca350fc7975d247ff2578b5f19d8b7c3c3b0787987ff8388c6bdd95b"
+    },
+    {
+      "task": "task-leisure05-gather-info-blue-archive-wakamo-youtube",
+      "task_file_count": 18,
+      "task_tree_sha256": "afe32dd115a1243ab96541166078e3e676b38ee06f148066593e6618d63ff4db"
+    },
+    {
+      "task": "task-leisure06-you-are-helping-plan-an",
+      "task_file_count": 18,
+      "task_tree_sha256": "e81fd86139b3b99f4267576d875f3bcfbd06bf078f835e11569806a6d80f1201"
+    },
+    {
+      "task": "task-leisure07-indian-recipe-grocery-plan",
+      "task_file_count": 18,
+      "task_tree_sha256": "eb493cee7d2fc0258f435642bf21a33643c6389720d039ebbb7748f9f4bc10c6"
+    },
+    {
+      "task": "task-leisure08-persian-recipe-grocery-plan",
+      "task_file_count": 18,
+      "task_tree_sha256": "716ba4e4441458e0b9bfac4679522d1d2289e6fe889b49dbc088255cb268c0fc"
+    },
+    {
+      "task": "task-leisure09-usda-branded-grocery-basket",
+      "task_file_count": 18,
+      "task_tree_sha256": "d27eac1a9a49b046bbbacb0ee2ae679b63186c075de178fdf2260388d01e2473"
+    },
+    {
+      "task": "task-research01-you-are-researcher-in-embodied",
+      "task_file_count": 18,
+      "task_tree_sha256": "e3dd8788282ee9e91a833d5989565a8d1343dd4a0ebaaffcf52f94dd7538139f"
+    },
+    {
+      "task": "task-research02-go-to-the-uspto",
+      "task_file_count": 18,
+      "task_tree_sha256": "0c901aa431d9f542067da2c32a5448f3356134942fac8e6847a57d7f222d6066"
+    },
+    {
+      "task": "task-research03-open-dataset-finder",
+      "task_file_count": 19,
+      "task_tree_sha256": "a1080a71e8ab15baf168df0dbc49bb6ef2bea94973ce3727720eb8ccc5278385"
+    },
+    {
+      "task": "task-research04-author-citation-chain",
+      "task_file_count": 18,
+      "task_tree_sha256": "294247fe3d80490ec471d904b2843564c457c96230044278fe877138903e5960"
+    },
+    {
+      "task": "task-research05-ml-conference-deadline-calendar",
+      "task_file_count": 18,
+      "task_tree_sha256": "af0d46d7ea198deaedd858bec5cc2a9a9719714dec34c4e1708c513d436bdd4b"
+    },
+    {
+      "task": "task-research06-public-dataset-shortlist-csv",
+      "task_file_count": 18,
+      "task_tree_sha256": "3189eae25591b948fd4083dc4dcb80d2095578c5038d30547e65bb99d851f455"
+    },
+    {
+      "task": "task-research07-ml-reproduction-readiness-audit",
+      "task_file_count": 18,
+      "task_tree_sha256": "dee6e5499e1c60933a13e1f67e611bbb91b250ecc304dc0d17f4697ca50311a3"
+    },
+    {
+      "task": "task-research08-ml-conference-calendar",
+      "task_file_count": 19,
+      "task_tree_sha256": "848d854ca06e59bba5bf86a03f0a1c0711267fa544a7f96c1bfd9367a025d464"
+    },
+    {
+      "task": "task-research09-research-grant-finder",
+      "task_file_count": 21,
+      "task_tree_sha256": "3f9d94dea087ec2f927ca261a0af0764fdc89696828d21859f36010fa7271704"
+    },
+    {
+      "task": "task-shop01-im-looking-for-backpack-under",
+      "task_file_count": 18,
+      "task_tree_sha256": "192c157f182994263acd84d96bbc94c7cbb3376411bc10066a3ac3b7d9bc6eb0"
+    },
+    {
+      "task": "task-shop02-find-me-large-size-hip",
+      "task_file_count": 19,
+      "task_tree_sha256": "bb73198a3eacbc305f2ca277a55a9d186973bcb6c049f961daa8215a5afeabc8"
+    },
+    {
+      "task": "task-shop03-choose-bag-suitable-for-20",
+      "task_file_count": 18,
+      "task_tree_sha256": "9f12277118a3f72dcddead93ce7b56861cfd434d9d6bc4456d4aada90da0b2e6"
+    },
+    {
+      "task": "task-shop04-help-me-choose-the-perfect",
+      "task_file_count": 18,
+      "task_tree_sha256": "4e2284c7d0de43dde6beab276ce24407d8d23d8625379853e7e38bbba06ef24e"
+    },
+    {
+      "task": "task-shop05-open-jdcom-and-help-me",
+      "task_file_count": 18,
+      "task_tree_sha256": "1324c474f5e94f427be5efccbbf5c9bdb43459f300bce669fe2a8ef1fa65cbfd"
+    },
+    {
+      "task": "task-shop06-help-me-look-at-the",
+      "task_file_count": 18,
+      "task_tree_sha256": "aeb4b0b685a02c97919308f0c251f51ca8865b9c0fe3ac30ac6ffb978d5273cf"
+    },
+    {
+      "task": "task-shop07-search-for-prices-of-adidas-samba-og",
+      "task_file_count": 18,
+      "task_tree_sha256": "336ef43ac47b51dd08f382d62dfddbd4c6b095e0d368cacf87998145ede0a9bd"
+    },
+    {
+      "task": "task-shop08-compile-table-car-models-automated-parking",
+      "task_file_count": 20,
+      "task_tree_sha256": "2eca30c7ebb31acb5921f2f9d31d55571e17b30e3e340328961b8f0239143624"
+    },
+    {
+      "task": "task-shop09-home-office-ergonomics-shopping-sheet",
+      "task_file_count": 18,
+      "task_tree_sha256": "bdca5fe46112f5e1bc149190291ae5df3bba556ee8da7f06c2a39afec3b43695"
+    },
+    {
+      "task": "task-shop10-birthday-gift-recommendations",
+      "task_file_count": 19,
+      "task_tree_sha256": "8e2e6d881c0ba56757040f453fc6c92bc7b5db0ce7d048640ccb5537049580dd"
+    },
+    {
+      "task": "task-shop11-home-office-setup",
+      "task_file_count": 20,
+      "task_tree_sha256": "e84ff9a9ed3fede2292a95a79e033aeff93e3a8e3aae8716c3d9122dde7d2d26"
+    },
+    {
+      "task": "task-shop12-price-history-shopping",
+      "task_file_count": 18,
+      "task_tree_sha256": "3e5c787a298ff165363aa00e1e2b1a7268beaeb4b06fb0f8be4b634dd12280d5"
+    },
+    {
+      "task": "task-software01-use-velato-to-write-melody",
+      "task_file_count": 18,
+      "task_tree_sha256": "2e44c154c02a8a8b1814badef714d2e730d8c6da6aa8ab2ffe5052ea20e02e70"
+    },
+    {
+      "task": "task-software02-create-complete-modern-website-for",
+      "task_file_count": 22,
+      "task_tree_sha256": "5d0029a3543bab55b867a29056f30d29bda615de19ee9c3f7928c8ac281f1f02"
+    },
+    {
+      "task": "task-software03-analyze-engagement-discrepancy-content-data",
+      "task_file_count": 21,
+      "task_tree_sha256": "cfa02702f0d25056f4e1fd9afd1c3fe095c8af719d36ab524d8e4076c9892a1a"
+    },
+    {
+      "task": "task-software04-create-pomodoro-timer-single-html-file",
+      "task_file_count": 20,
+      "task_tree_sha256": "230d7dac535ff365cba75ba4274bd66f9ebe4692121e5a68ade5b3e3f9015941"
+    },
+    {
+      "task": "task-software05-cloud-gpu-pricing",
+      "task_file_count": 18,
+      "task_tree_sha256": "52777510f9571d9342a843c48456530d4b1ddaef434580f05402605370fb7c3d"
+    },
+    {
+      "task": "task-software06-llm-api-pricing",
+      "task_file_count": 18,
+      "task_tree_sha256": "e2116038f7846c86f67e156ce2baa32252b54de2c3e099ef9f03964ba2acd126"
+    },
+    {
+      "task": "task-software07-saas-stack-cost-calculator",
+      "task_file_count": 19,
+      "task_tree_sha256": "485244a662bc9a32b213f030533c7b28b1566efa12301e274d7765b7981b74bd"
+    },
+    {
+      "task": "task-software08-llm-api-pricing-artifact",
+      "task_file_count": 19,
+      "task_tree_sha256": "4672badc21247beaa9670fa18b012eab32253bdd2671ae7fd7fbd00a9086b5b5"
+    },
+    {
+      "task": "task-software09-cloud-cost-comparison",
+      "task_file_count": 18,
+      "task_tree_sha256": "1812aa85d988d4b9230463f31fa6b2394d2b83957229f76e292c54ab4634a03e"
+    },
+    {
+      "task": "task-travel01-this-is-set-of-junior",
+      "task_file_count": 19,
+      "task_tree_sha256": "df36b75a3fbddb835cd2877cfda498938db9cae9370f6a70252ed7c7c7b38e7e"
+    },
+    {
+      "task": "task-travel02-train-from-kanazawa-to-hakone-yumoto",
+      "task_file_count": 19,
+      "task_tree_sha256": "ff8e24efc16f8ceebb6a31e84ce5645ef8d615666a33f124db963a7a080f321a"
+    },
+    {
+      "task": "task-travel03-im-spending-christmas-at-llao",
+      "task_file_count": 19,
+      "task_tree_sha256": "25a885ce5612d78fe1e0c3a48ac28b0e683a7f28d0841ae7951729056d58ae94"
+    },
+    {
+      "task": "task-travel04-i-want-to-drive-from",
+      "task_file_count": 18,
+      "task_tree_sha256": "f979eba5fdb3933d108fb5e889dc1a4a81979915c84906e9546c197c5bd60f10"
+    },
+    {
+      "task": "task-travel05-search-online-to-find-information",
+      "task_file_count": 19,
+      "task_tree_sha256": "77f40d1b13760b74c2fd44a77f0afbcef1b726c04d57660c5a2cb4f9221e8e66"
+    },
+    {
+      "task": "task-travel06-go-to-insuremytrip-search",
+      "task_file_count": 19,
+      "task_tree_sha256": "4dab925109f044902be952734a135a8dada3dc461619211fe869639b0bf102de"
+    },
+    {
+      "task": "task-travel07-go-to-dhl-fedex",
+      "task_file_count": 19,
+      "task_tree_sha256": "182d4923f962ec92918bf59d13b0ee32f1a14144c3ffbf5c593676cef0c2e9fb"
+    },
+    {
+      "task": "task-travel08-city-relocation-compare",
+      "task_file_count": 18,
+      "task_tree_sha256": "c2aad88ff07c0ea5c2d37e7b77de13e7b03578cc32f4a15b599ca931212a37e5"
+    },
+    {
+      "task": "task-travel09-stanford-studio-rental-feasibility",
+      "task_file_count": 18,
+      "task_tree_sha256": "d3c6575ab44e57ea083289a5ef2eb91d24aa103e1e8f2c2762f9b6ba31c8df2d"
+    },
+    {
+      "task": "task-travel10-conference-trip-planner",
+      "task_file_count": 19,
+      "task_tree_sha256": "6d3c4fb5d32d2d3d0ab29d2347bd4b098d05359343f58ba7be9d725760d7bbdf"
+    }
+  ]
+}

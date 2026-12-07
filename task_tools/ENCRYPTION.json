@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "suite": "EverydayBench",
+  "task_count": 77,
+  "encoded_file_count": 731,
+  "scheme": "cocoabench-xor-sha256-base64-v1",
+  "cocoabench_reference": {
+    "repository": "https://github.com/cocoabench/cocoa-agent",
+    "commit": "0142190e72d633493db801220a76082c4eac6dbc",
+    "files": [
+      "encrypt.py",
+      "decrypt.py"
+    ]
+  },
+  "scope": "All per-task files outside environment/ are encoded; the image definition and the shared judge code remain readable.",
+  "security": "Anti-indexing obfuscation only. Each deterministic canary is published beside its encoded files.",
+  "decoded_digests": "SUITE_MANIFEST.json records the SHA-256 of every task's decoded files.",
+  "tool": "task_tools/task_encoding.py"
+}

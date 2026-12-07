@@ -1,0 +1,78 @@
+task,previous_name,domain
+task-shop01-im-looking-for-backpack-under,task-01-im-looking-for-backpack-under,Consumer Products & Shopping
+task-shop02-find-me-large-size-hip,task-26-find-me-large-size-hip,Consumer Products & Shopping
+task-shop03-choose-bag-suitable-for-20,task-31-choose-bag-suitable-for-20,Consumer Products & Shopping
+task-shop04-help-me-choose-the-perfect,task-32-help-me-choose-the-perfect,Consumer Products & Shopping
+task-shop05-open-jdcom-and-help-me,task-37-open-jdcom-and-help-me,Consumer Products & Shopping
+task-shop06-help-me-look-at-the,task-38-help-me-look-at-the,Consumer Products & Shopping
+task-shop07-search-for-prices-of-adidas-samba-og,task-56-search-for-prices-of-nike-vomero,Consumer Products & Shopping
+task-shop08-compile-table-car-models-automated-parking,task-95-compile-table-car-models-automated-parking,Consumer Products & Shopping
+task-shop09-home-office-ergonomics-shopping-sheet,task-ar-006-home-office-ergonomics-shopping-sheet,Consumer Products & Shopping
+task-shop10-birthday-gift-recommendations,task-birthday-gift-recommendations,Consumer Products & Shopping
+task-shop11-home-office-setup,task-home-office-setup,Consumer Products & Shopping
+task-shop12-price-history-shopping,task-price-history-shopping,Consumer Products & Shopping
+task-travel01-this-is-set-of-junior,task-28-this-is-set-of-junior,Travel & Local Services
+task-travel02-train-from-kanazawa-to-hakone-yumoto,task-36-want-to-buy-an-m5,Travel & Local Services
+task-travel03-im-spending-christmas-at-llao,task-48-im-spending-christmas-at-llao,Travel & Local Services
+task-travel04-i-want-to-drive-from,task-67-i-want-to-drive-from,Travel & Local Services
+task-travel05-search-online-to-find-information,task-88-search-online-to-find-information,Travel & Local Services
+task-travel06-go-to-insuremytrip-search,task-107-go-to-insuremytrip-search,Travel & Local Services
+task-travel07-go-to-dhl-fedex,task-112-go-to-dhl-fedex,Travel & Local Services
+task-travel08-city-relocation-compare,task-w6-city-relocation-compare,Travel & Local Services
+task-travel09-stanford-studio-rental-feasibility,task-sept-stanford-studio-rental-feasibility,Travel & Local Services
+task-travel10-conference-trip-planner,task-conference-trip-planner,Travel & Local Services
+task-leisure01-compare-booker-shortlisted-novels,task-15-help-me-get-all-2025,"Food, Culture & Entertainment"
+task-leisure02-honkai-star-rail-progression-guide,task-20-search-baidu-tieba-to-find,"Food, Culture & Entertainment"
+task-leisure03-tell-me-best-hunter-class-solo-leveling,task-53-tell-me-best-hunter-class-solo-leveling,"Food, Culture & Entertainment"
+task-leisure04-search-for-the-douban-rating,task-54-search-for-the-douban-rating,"Food, Culture & Entertainment"
+task-leisure05-gather-info-blue-archive-wakamo-youtube,task-66-gather-info-blue-archive-wakamo-youtube,"Food, Culture & Entertainment"
+task-leisure06-you-are-helping-plan-an,task-96-you-are-helping-plan-an,"Food, Culture & Entertainment"
+task-leisure07-indian-recipe-grocery-plan,task-sept-indian-recipe-grocery-plan,"Food, Culture & Entertainment"
+task-leisure08-persian-recipe-grocery-plan,task-sept-persian-recipe-grocery-plan,"Food, Culture & Entertainment"
+task-leisure09-usda-branded-grocery-basket,task-sept-usda-branded-grocery-basket,"Food, Culture & Entertainment"
+task-research01-you-are-researcher-in-embodied,task-29-you-are-researcher-in-embodied,Research
+task-research02-go-to-the-uspto,task-102-go-to-the-uspto,Research
+task-research03-open-dataset-finder,task-w13-open-dataset-finder,Research
+task-research04-author-citation-chain,task-w28-author-citation-chain,Research
+task-research05-ml-conference-deadline-calendar,task-ar-002-ml-conference-deadline-calendar,Research
+task-research06-public-dataset-shortlist-csv,task-ar-003-public-dataset-shortlist-csv,Research
+task-research07-ml-reproduction-readiness-audit,task-sept-ml-reproduction-readiness-audit,Research
+task-research08-ml-conference-calendar,task-ml-conference-calendar,Research
+task-research09-research-grant-finder,task-research-grant-finder,Research
+task-edu01-search-organize-jobs-women-over-50,task-71-search-organize-jobs-women-over-50,Education & Careers
+task-edu02-grad-program-comparison,task-w2-grad-program-comparison,Education & Careers
+task-edu03-online-mba-compare,task-w23-online-mba-compare,Education & Careers
+task-edu04-job-application-tracker,task-ar-010-job-application-tracker,Education & Careers
+task-edu05-stanford-course-plan,task-sept-stanford-course-plan,Education & Careers
+task-edu06-cs-phd-program-finder,task-cs-phd-program-finder,Education & Careers
+task-edu07-job-gap-analyzer,task-job-gap-analyzer,Education & Careers
+task-edu08-professor-research-chain,task-professor-research-chain,Education & Careers
+task-edu09-scholarship-finder,task-scholarship-finder,Education & Careers
+task-biz01-list-crh-subsidiaries,task-18-help-me-find-out-how,Business
+task-biz02-austin-bookstore-newsletter-launch-plan,task-73-i-have-a-pressure-washing,Business
+task-biz03-sneaker-reseller-stockx-or-goat-compare,task-90-sneaker-reseller-stockx-or-goat-compare,Business
+task-biz04-go-to-commercialcafe-and,task-105-go-to-commercialcafe-and,Business
+task-biz05-go-to-airbnb-and,task-106-go-to-airbnb-and,Business
+task-biz06-etf-portfolio-builder,task-w1-etf-portfolio-builder,Business
+task-biz07-vc-portfolio-chain,task-w27-vc-portfolio-chain,Business
+task-biz08-grant-opportunity-tracker,task-ar-007-grant-opportunity-tracker,Business
+task-biz09-local-business-competitor-map,task-ar-008-local-business-competitor-map,Business
+task-health01-what-are-the-drivingtraffic-exams,task-21-what-are-the-drivingtraffic-exams,Health & Public Affairs
+task-health02-classify-hair-care-products-by-tier,task-55-classify-hair-care-products-by-tier,Health & Public Affairs
+task-health03-go-to-bellarmine-sodexo-dining-hall,task-58-go-to-bellarmine-sodexo-dining-hall,Health & Public Affairs
+task-health04-go-to-the-usitc,task-111-go-to-the-usitc,Health & Public Affairs
+task-health05-go-to-the-uscis,task-114-go-to-the-uscis,Health & Public Affairs
+task-health06-go-to-the-bureau,task-115-go-to-the-bureau,Health & Public Affairs
+task-health07-go-to-clinicaltrialsgov-and,task-116-go-to-clinicaltrialsgov-and,Health & Public Affairs
+task-health08-go-to-the-fdas,task-117-go-to-the-fdas,Health & Public Affairs
+task-health09-product-recall-alert-sheet,task-ar-009-product-recall-alert-sheet,Health & Public Affairs
+task-health10-medication-cost-comparison,task-medication-cost-comparison,Health & Public Affairs
+task-software01-use-velato-to-write-melody,task-24-use-velato-to-write-melody,Software & Data Work
+task-software02-create-complete-modern-website-for,task-42-create-complete-modern-website-for,Software & Data Work
+task-software03-analyze-engagement-discrepancy-content-data,task-83-analyze-engagement-discrepancy-content-data,Software & Data Work
+task-software04-create-pomodoro-timer-single-html-file,task-87-create-ear-training-tool-single-html-file,Software & Data Work
+task-software05-cloud-gpu-pricing,task-w3-cloud-gpu-pricing,Software & Data Work
+task-software06-llm-api-pricing,task-w9-llm-api-pricing,Software & Data Work
+task-software07-saas-stack-cost-calculator,task-ar-001-saas-stack-cost-calculator,Software & Data Work
+task-software08-llm-api-pricing-artifact,task-ar-004-llm-api-pricing-artifact,Software & Data Work
+task-software09-cloud-cost-comparison,task-cloud-cost-comparison,Software & Data Work
