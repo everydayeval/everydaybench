@@ -183,7 +183,34 @@ but scores can differ from a run that had it.
 Agent credentials are separate from judge credentials and are supplied in the
 normal way for the selected Harbor agent.
 
-## Run the benchmark
+## Run from the Harbor registry
+
+EverydayBench is published on the Harbor registry as
+[`everydayeval/everydaybench`](https://hub.harborframework.com/datasets/everydayeval/everydaybench).
+With Harbor 0.24.0 and a running Docker daemon, you can run it without cloning
+this repository:
+
+```bash
+uv tool install harbor==0.24.0
+
+export EVERYDAYBENCH_JUDGE_API_KEY=...
+harbor run -d everydayeval/everydaybench \
+  --agent codex \
+  --model gpt-6.1-sol \
+  --ak version=0.163.0 \
+  --ak reasoning_effort=high \
+  --n-attempts 1 \
+  --agent-setup-timeout-multiplier 3 \
+  --n-concurrent 4 \
+  --resume-trajectory
+```
+
+`--resume-trajectory` is required: without it the second step starts a new
+agent session that has not seen the first step's conversation. In the
+registry copy, each task's rubric, schema and checks stay encoded and are
+decoded only inside the judging container.
+
+## Run the benchmark from this repository
 
 ```bash
 export EVERYDAYBENCH_JUDGE_API_KEY=...
